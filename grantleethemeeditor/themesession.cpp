@@ -10,6 +10,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace GrantleeThemeEditor;
@@ -81,5 +82,9 @@ void ThemeSession::writeSession(const QString &directory)
     global.writeEntry(u"extraPagesName"_s, mExtraPage);
     global.writeEntry(u"themeTypeName"_s, mThemeTypeName);
     global.writeEntry(u"version"_s, mVersion);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }

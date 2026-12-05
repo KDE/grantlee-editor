@@ -14,6 +14,7 @@
 #include <KZip>
 #include <QLineEdit>
 #include <QTemporaryFile>
+#include <kconfig_version.h>
 
 #include <QGridLayout>
 #include <QLabel>
@@ -190,7 +191,11 @@ void DesktopFilePage::saveAsFilename(const QString &filename)
     desktopFile.desktopGroup().writeEntry(u"Author"_s, mAuthor->text());
     desktopFile.desktopGroup().writeEntry(u"AuthorEmail"_s, mEmail->text());
     desktopFile.desktopGroup().writeEntry(u"ThemeVersion"_s, mVersion->text());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    desktopFile.desktopGroup().syncNow();
+#else
     desktopFile.desktopGroup().sync();
+#endif
 }
 
 void DesktopFilePage::installTheme(const QString &themePath)
