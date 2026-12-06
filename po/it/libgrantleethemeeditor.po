@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgrantleethemeeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-10-17 16:41+0200\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -17,49 +17,49 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 26.04.0\n"
 
-#: desktopfilepage.cpp:31
+#: desktopfilepage.cpp:32
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Nome:"
 
-#: desktopfilepage.cpp:39
+#: desktopfilepage.cpp:40
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Author:"
 msgstr "Autore:"
 
-#: desktopfilepage.cpp:46
+#: desktopfilepage.cpp:47
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Email:"
 msgstr "Posta elettronica:"
 
-#: desktopfilepage.cpp:53
+#: desktopfilepage.cpp:54
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Descrizione:"
 
-#: desktopfilepage.cpp:61
+#: desktopfilepage.cpp:62
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Filename:"
 msgstr "Nome file:"
 
-#: desktopfilepage.cpp:70
+#: desktopfilepage.cpp:71
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Version:"
 msgstr "Versione:"
 
-#: desktopfilepage.cpp:79
+#: desktopfilepage.cpp:80
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Extract Headers:"
 msgstr "Estrai intestazioni:"
 
-#: desktopfilepage.cpp:84
+#: desktopfilepage.cpp:85
 #, kde-format
 msgid ""
 "Be careful, Grantlee does not support '-' in variable name. So when you want "
@@ -71,12 +71,12 @@ msgstr ""
 "esempio «X-Original-To», aggiungi «X-Original-To» all'elenco, ma usa "
 "«XOriginalTo» come nome di variabile in Grantlee (rimuovi «-» dal nome)."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr "Impossibile aggiungere il file nell'archivio ZIP."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"
@@ -159,14 +159,14 @@ msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "Chiudi scheda"
 
-#: themesession.cpp:59
+#: themesession.cpp:60
 #, kde-format
 msgid "You are trying to load a theme which cannot be read by this application"
 msgstr ""
 "Stai cercando di caricare un tema che non può essere letto da questa "
 "applicazione"
 
-#: themesession.cpp:60
+#: themesession.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Error During Theme Loading"

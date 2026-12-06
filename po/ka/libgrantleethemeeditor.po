@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantlee-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-10-15 04:46+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -18,49 +18,49 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.10\n"
 
-#: desktopfilepage.cpp:31
+#: desktopfilepage.cpp:32
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "სახელი:"
 
-#: desktopfilepage.cpp:39
+#: desktopfilepage.cpp:40
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Author:"
 msgstr "ავტორი:"
 
-#: desktopfilepage.cpp:46
+#: desktopfilepage.cpp:47
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Email:"
 msgstr "ელფოტა:"
 
-#: desktopfilepage.cpp:53
+#: desktopfilepage.cpp:54
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "აღწერა:"
 
-#: desktopfilepage.cpp:61
+#: desktopfilepage.cpp:62
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Filename:"
 msgstr "ფაილის სახელი:"
 
-#: desktopfilepage.cpp:70
+#: desktopfilepage.cpp:71
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Version:"
 msgstr "ვერსია:"
 
-#: desktopfilepage.cpp:79
+#: desktopfilepage.cpp:80
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Extract Headers:"
 msgstr "თავსართების გამოღება:"
 
-#: desktopfilepage.cpp:84
+#: desktopfilepage.cpp:85
 #, kde-format
 msgid ""
 "Be careful, Grantlee does not support '-' in variable name. So when you want "
@@ -71,12 +71,12 @@ msgstr ""
 "როცა გნებავთ დაამატოთ თავსართი \"X-Original-To\", სიაშ დაამატეთ \"X-Original-"
 "To\" დაამატეთ, მაგრამ ცვლადად\"XOriginalTo\" გამოიყენეთ (\"-\"-ების გარეშე)."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr "ZIP ფაილში ჩამატების შეცდომა."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"
@@ -159,12 +159,12 @@ msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "ჩანართის დახურვა"
 
-#: themesession.cpp:59
+#: themesession.cpp:60
 #, kde-format
 msgid "You are trying to load a theme which cannot be read by this application"
 msgstr "თქვენ ცდილობთ ჩატვირთოთ თემა, რომლის წაკითხვა ამ აპლიკაციას არ შუძლია"
 
-#: themesession.cpp:60
+#: themesession.cpp:61
 #, kde-format
 msgctxt "@title:window"
 msgid "Error During Theme Loading"

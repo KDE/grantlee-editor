@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2015-02-04 15:56+0000\n"
 "Last-Translator: Emrah Dautbegovic <edautbegov1@etf.unsa.ba>\n"
 "Language-Team: bosanski <bs@li.org>\n"
@@ -20,56 +20,56 @@ msgstr ""
 "X-Launchpad-Export-Date: 2015-02-05 07:08+0000\n"
 "X-Generator: Launchpad (build 17331)\n"
 
-#: desktopfilepage.cpp:31
+#: desktopfilepage.cpp:32
 #, fuzzy, kde-format
 #| msgid "Name:"
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Ime:"
 
-#: desktopfilepage.cpp:39
+#: desktopfilepage.cpp:40
 #, fuzzy, kde-format
 #| msgid "Author:"
 msgctxt "@label:textbox"
 msgid "Author:"
 msgstr "Autor:"
 
-#: desktopfilepage.cpp:46
+#: desktopfilepage.cpp:47
 #, fuzzy, kde-format
 #| msgid "Email:"
 msgctxt "@label:textbox"
 msgid "Email:"
 msgstr "E-pošta:"
 
-#: desktopfilepage.cpp:53
+#: desktopfilepage.cpp:54
 #, fuzzy, kde-format
 #| msgid "Description:"
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Opis:"
 
-#: desktopfilepage.cpp:61
+#: desktopfilepage.cpp:62
 #, fuzzy, kde-format
 #| msgid "Filename:"
 msgctxt "@label:textbox"
 msgid "Filename:"
 msgstr "Naziv datoteke:"
 
-#: desktopfilepage.cpp:70
+#: desktopfilepage.cpp:71
 #, fuzzy, kde-format
 #| msgid "Version:"
 msgctxt "@label:textbox"
 msgid "Version:"
 msgstr "Verzija:"
 
-#: desktopfilepage.cpp:79
+#: desktopfilepage.cpp:80
 #, fuzzy, kde-format
 #| msgid "Extract Headers:"
 msgctxt "@label:textbox"
 msgid "Extract Headers:"
 msgstr "Raspakuj zaglavlja:"
 
-#: desktopfilepage.cpp:84
+#: desktopfilepage.cpp:85
 #, kde-format
 msgid ""
 "Be careful, Grantlee does not support '-' in variable name. So when you want "
@@ -81,13 +81,13 @@ msgstr ""
 "\"X-Original-To\" u listu,ali koristite \"XOriginalTo\"  kao varijablu u "
 "Grantlee (izbacite '-' iz imena)."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, fuzzy, kde-format
 #| msgid "Failed to add file."
 msgid "Failed to add file into ZIP archive."
 msgstr "Neuspjelo dodavanje datoteke."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, fuzzy, kde-format
 #| msgid "Failed to add file."
 msgctxt "@title:window"
@@ -183,13 +183,13 @@ msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "Zatvori karticu"
 
-#: themesession.cpp:59
+#: themesession.cpp:60
 #, kde-format
 msgid "You are trying to load a theme which cannot be read by this application"
 msgstr ""
 "Pokušavate otvoriti temu koja ne može biti učitana pomoću ove aplikacije"
 
-#: themesession.cpp:60
+#: themesession.cpp:61
 #, fuzzy, kde-format
 #| msgid "Error during theme loading"
 msgctxt "@title:window"

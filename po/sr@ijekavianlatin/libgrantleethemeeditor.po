@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgrantleethemeeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2017-09-28 18:00+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -18,56 +18,56 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: desktopfilepage.cpp:31
+#: desktopfilepage.cpp:32
 #, fuzzy, kde-format
 #| msgid "Name:"
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Ime:"
 
-#: desktopfilepage.cpp:39
+#: desktopfilepage.cpp:40
 #, fuzzy, kde-format
 #| msgid "Author:"
 msgctxt "@label:textbox"
 msgid "Author:"
 msgstr "Autor:"
 
-#: desktopfilepage.cpp:46
+#: desktopfilepage.cpp:47
 #, fuzzy, kde-format
 #| msgid "Email:"
 msgctxt "@label:textbox"
 msgid "Email:"
 msgstr "E‑pošta:"
 
-#: desktopfilepage.cpp:53
+#: desktopfilepage.cpp:54
 #, fuzzy, kde-format
 #| msgid "Description:"
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Opis:"
 
-#: desktopfilepage.cpp:61
+#: desktopfilepage.cpp:62
 #, fuzzy, kde-format
 #| msgid "Filename:"
 msgctxt "@label:textbox"
 msgid "Filename:"
 msgstr "Ime fajla:"
 
-#: desktopfilepage.cpp:70
+#: desktopfilepage.cpp:71
 #, fuzzy, kde-format
 #| msgid "Version:"
 msgctxt "@label:textbox"
 msgid "Version:"
 msgstr "Verzija:"
 
-#: desktopfilepage.cpp:79
+#: desktopfilepage.cpp:80
 #, fuzzy, kde-format
 #| msgid "Extract Headers:"
 msgctxt "@label:textbox"
 msgid "Extract Headers:"
 msgstr "Izvučena zaglavlja:"
 
-#: desktopfilepage.cpp:84
+#: desktopfilepage.cpp:85
 #, kde-format
 msgid ""
 "Be careful, Grantlee does not support '-' in variable name. So when you want "
@@ -79,12 +79,12 @@ msgstr ""
 "Original-To“ ali za ime promenljive zadajte „XOriginalTo“ (sa uklonjenim "
 "crticama)."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr "Ne mogu da dodam fajl u ZIP arhivu."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"
@@ -178,12 +178,12 @@ msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "Zatvori jezičak"
 
-#: themesession.cpp:59
+#: themesession.cpp:60
 #, kde-format
 msgid "You are trying to load a theme which cannot be read by this application"
 msgstr "Pokušavate da učitate temu koju ovaj program ne može da pročita."
 
-#: themesession.cpp:60
+#: themesession.cpp:61
 #, fuzzy, kde-format
 #| msgid "Error during theme loading"
 msgctxt "@title:window"

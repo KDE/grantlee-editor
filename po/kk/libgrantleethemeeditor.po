@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2013-09-18 05:15+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -17,56 +17,56 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 1.2\n"
 
-#: desktopfilepage.cpp:31
+#: desktopfilepage.cpp:32
 #, fuzzy, kde-format
 #| msgid "Name:"
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Атауы:"
 
-#: desktopfilepage.cpp:39
+#: desktopfilepage.cpp:40
 #, fuzzy, kde-format
 #| msgid "Author:"
 msgctxt "@label:textbox"
 msgid "Author:"
 msgstr "Авторы: "
 
-#: desktopfilepage.cpp:46
+#: desktopfilepage.cpp:47
 #, fuzzy, kde-format
 #| msgid "Email:"
 msgctxt "@label:textbox"
 msgid "Email:"
 msgstr "Эл.поштасы:"
 
-#: desktopfilepage.cpp:53
+#: desktopfilepage.cpp:54
 #, fuzzy, kde-format
 #| msgid "Description:"
 msgctxt "@label:textbox"
 msgid "Description:"
 msgstr "Сипаттамасы:"
 
-#: desktopfilepage.cpp:61
+#: desktopfilepage.cpp:62
 #, fuzzy, kde-format
 #| msgid "Filename:"
 msgctxt "@label:textbox"
 msgid "Filename:"
 msgstr "Файл атауы:"
 
-#: desktopfilepage.cpp:70
+#: desktopfilepage.cpp:71
 #, fuzzy, kde-format
 #| msgid "Version:"
 msgctxt "@label:textbox"
 msgid "Version:"
 msgstr "Нұсқасы:"
 
-#: desktopfilepage.cpp:79
+#: desktopfilepage.cpp:80
 #, fuzzy, kde-format
 #| msgid "Extract Headers:"
 msgctxt "@label:textbox"
 msgid "Extract Headers:"
 msgstr "Айдарларын тарқату:"
 
-#: desktopfilepage.cpp:84
+#: desktopfilepage.cpp:85
 #, kde-format
 msgid ""
 "Be careful, Grantlee does not support '-' in variable name. So when you want "
@@ -78,13 +78,13 @@ msgstr ""
 "дегенді қосыңыз, бірақ Grantlee айнымалы ретінде \"XOriginlTo\" дегенді "
 "қолданыңыз (атауында '-' дегенді алып тастап)."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, fuzzy, kde-format
 #| msgid "Failed to add file."
 msgid "Failed to add file into ZIP archive."
 msgstr "Файлды қосу жаңылысы."
 
-#: desktopfilepage.cpp:129 editorpage.cpp:101
+#: desktopfilepage.cpp:130 editorpage.cpp:101
 #, fuzzy, kde-format
 #| msgid "Failed to add file."
 msgctxt "@title:window"
@@ -180,12 +180,12 @@ msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "Қойындыны жабу"
 
-#: themesession.cpp:59
+#: themesession.cpp:60
 #, kde-format
 msgid "You are trying to load a theme which cannot be read by this application"
 msgstr "Бұл бағдарлама оқи алмайтын нақышты жүктеп алмақсыз"
 
-#: themesession.cpp:60
+#: themesession.cpp:61
 #, fuzzy, kde-format
 #| msgid "Error during theme loading"
 msgctxt "@title:window"
