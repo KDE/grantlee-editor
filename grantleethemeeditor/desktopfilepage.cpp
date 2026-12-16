@@ -86,6 +86,7 @@ DesktopFilePage::DesktopFilePage(const QString &defaultFileName, DesktopFilePage
                                     "\"X-Original-To\" in list, but use \"XOriginalTo\" as variable in Grantlee (remove '-' in name).")
                              + u"</b></qt>"_s,
                          this);
+        lab->setTextFormat(Qt::RichText);
         lab->setWordWrap(true);
         gridLayout->addWidget(lab, row, 0, 1, 2);
 
