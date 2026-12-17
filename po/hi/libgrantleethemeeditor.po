@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantlee-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2024-12-15 17:37+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -71,12 +71,12 @@ msgstr ""
 "जोड़ें, लेकिन ग्रांटली में वेरिएबल के रूप में \"XOriginalTo\" का उपयोग करें (नाम में '-' हटा "
 "दें)।"
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr "फ़ाइल को ZIP संग्रह में जोड़ने में विफल."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"

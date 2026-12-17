@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-10-15 23:15+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -72,12 +72,12 @@ msgstr ""
 "\" do seznamu, ale v Grantlee použijte jako proměnnou \"XOriginalTo\" (z "
 "názvu odstraňte znak '-')."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr "Selhalo přidání souboru do archivu ZIP."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"

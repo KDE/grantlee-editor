@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgrantleethemeeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-10-15 17:58+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -74,12 +74,12 @@ msgstr ""
 "додайте до списку «X-Original-To» але використовуйте у Grantlee змінну "
 "«XOriginalTo» (вилучіть «-» з назви)."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr "Не вдалося додати файл до архіву ZIP."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"

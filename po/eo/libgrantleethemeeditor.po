@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantlee-editor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2024-06-19 22:33+0200\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -73,12 +73,12 @@ msgstr ""
 "kroman kaplinion kiel \"X-Original-To\" aldonu \"X-Original-To\" en listo, "
 "sed uzu \"XOriginalTo\" kiel variablon en Grantlee (forigu '-' en nomo) ."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr "Malsukcesis aldoni dosieron al ZIP-arkivo."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"

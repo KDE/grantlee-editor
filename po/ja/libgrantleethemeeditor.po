@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libgrantleethemeeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2013-08-19 00:13-0700\n"
 "Last-Translator: Japanese KDE translation team <kde-jp@kde.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -64,12 +64,12 @@ msgid ""
 "use \"XOriginalTo\" as variable in Grantlee (remove '-' in name)."
 msgstr ""
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgid "Failed to add file into ZIP archive."
 msgstr ""
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to add file"

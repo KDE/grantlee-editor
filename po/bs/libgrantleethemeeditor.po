@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grantle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:07+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2015-02-04 15:56+0000\n"
 "Last-Translator: Emrah Dautbegovic <edautbegov1@etf.unsa.ba>\n"
 "Language-Team: bosanski <bs@li.org>\n"
@@ -81,13 +81,13 @@ msgstr ""
 "\"X-Original-To\" u listu,ali koristite \"XOriginalTo\"  kao varijablu u "
 "Grantlee (izbacite '-' iz imena)."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, fuzzy, kde-format
 #| msgid "Failed to add file."
 msgid "Failed to add file into ZIP archive."
 msgstr "Neuspjelo dodavanje datoteke."
 
-#: desktopfilepage.cpp:130 editorpage.cpp:101
+#: desktopfilepage.cpp:131 editorpage.cpp:101
 #, fuzzy, kde-format
 #| msgid "Failed to add file."
 msgctxt "@title:window"
