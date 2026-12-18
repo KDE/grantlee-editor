@@ -1,0 +1,228 @@
+# Latvian translation for grantlee-editor.
+# This file is distributed under the same license as the grantlee-editor package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: grantlee-editor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:47+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: contactprintthemeconfiguredialog.cpp:35
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure"
+msgstr "Konfigurēt"
+
+#: contactprintthemeconfiguredialog.cpp:46
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Default contact:"
+msgstr "Noklusējuma kontakts:"
+
+#: contactprintthemeconfiguredialog.cpp:52
+#, kde-format
+msgid "General"
+msgstr "Vispārīgi"
+
+#: contactprintthemeconfiguredialog.cpp:55
+#, kde-format
+msgid "Default Template"
+msgstr "Noklusējuma veidne"
+
+#. i18n: ectx: Menu (edit)
+#: contactprintthemeeditorui.rc:16
+#, kde-format
+msgid "&Edit"
+msgstr "&Rediģēt"
+
+#. i18n: ectx: Menu (Display)
+#: contactprintthemeeditorui.rc:22
+#, kde-format
+msgid "&Display"
+msgstr "&Attēlot"
+
+#: editorpage.cpp:58
+#, kde-format
+msgid "Theme Templates:"
+msgstr "Motīvu veidnes:"
+
+#: main.cpp:24 main.cpp:26
+#, kde-format
+msgid "Contact Print Theme Editor"
+msgstr "Kontaktu drukas motīvu redaktors"
+
+#: main.cpp:28
+#, kde-format
+msgid "Copyright © 2015-%1 contactprintthemeeditor authors"
+msgstr "Autortiesības © 2015-%1 contactprintthemeeditor autori"
+
+#: main.cpp:29
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: main.cpp:29
+#, kde-format
+msgid "Maintainer"
+msgstr "Uzturētājs"
+
+#: themeeditormainwindow.cpp:79
+#, kde-format
+msgid "Load Recent Theme..."
+msgstr "Ielādēt neseno motīvu…"
+
+#: themeeditormainwindow.cpp:86
+#, kde-format
+msgctxt "@action"
+msgid "Add Extra Page..."
+msgstr "Pievienot papildu lapu…"
+
+#: themeeditormainwindow.cpp:90
+#, kde-format
+msgid "Upload theme..."
+msgstr "Augšupielādēt motīvu…"
+
+#: themeeditormainwindow.cpp:96
+#, kde-format
+msgid "New theme..."
+msgstr "Jauns motīvs…"
+
+#: themeeditormainwindow.cpp:99
+#, kde-format
+msgid "Open theme..."
+msgstr "Atvērt motīvu…"
+
+#: themeeditormainwindow.cpp:101
+#, kde-format
+msgid "Save theme"
+msgstr "Saglabāt motīvu"
+
+#: themeeditormainwindow.cpp:104
+#, kde-format
+msgid "Save theme as..."
+msgstr "Saglabāt motīvu kā…"
+
+#: themeeditormainwindow.cpp:110
+#, kde-format
+msgctxt "@action"
+msgid "Install theme"
+msgstr "Instalēt motīvu"
+
+#: themeeditormainwindow.cpp:114
+#, kde-format
+msgctxt "@action"
+msgid "Insert File..."
+msgstr "Ievietot datni…"
+
+#: themeeditormainwindow.cpp:118
+#, kde-format
+msgctxt "@action"
+msgid "Manage themes..."
+msgstr "Pārvaldīt motīvus…"
+
+#: themeeditormainwindow.cpp:122
+#, kde-format
+msgid "Update view"
+msgstr "Atjaunināt skatu"
+
+#: themeeditormainwindow.cpp:193 themeeditormainwindow.cpp:326
+#, kde-format
+msgid "Select theme directory"
+msgstr "Izvēlieties motīva mapi"
+
+#: themeeditormainwindow.cpp:209
+#, kde-format
+msgid "Directory does not contain a theme file. We cannot load theme."
+msgstr "Mapē nav motīva datnes. Motīvu nevar ielādēt."
+
+#: themeeditorpage.cpp:42
+#, kde-format
+msgid "Editor (%1)"
+msgstr "Redaktors (%1)"
+
+#: themeeditorpage.cpp:48
+#, kde-format
+msgid "Desktop File"
+msgstr "Darbvirsmas datne"
+
+#: themeeditorpage.cpp:136
+#, kde-format
+msgid "Theme already exists. Do you want to overwrite it?"
+msgstr "Motīvs jau eksistē. Vai vēlaties to pārrakstīt?"
+
+#: themeeditorpage.cpp:137
+#, kde-format
+msgid "Theme already exists"
+msgstr "Motīvs jau eksistē"
+
+#: themeeditorpage.cpp:145
+#, kde-format
+msgid "Cannot create theme folder."
+msgstr "Neizdevās izveidot motīva mapi."
+
+#: themeeditorpage.cpp:155
+#, kde-format
+msgid "Theme installed in \"%1\""
+msgstr "Motīvs instalēts „%1“"
+
+#: themeeditorpage.cpp:176
+#, kde-format
+msgid "We cannot add preview file in zip file"
+msgstr "Priekšskatījuma datni nevar pievienot zip datnei"
+
+#: themeeditorpage.cpp:176
+#, kde-format
+msgid "Failed to add file."
+msgstr "Neizdevās pievienot datni."
+
+#: themeeditorpage.cpp:190
+#, kde-format
+msgid "My favorite KMail header"
+msgstr "Mana iecienītā KMail galvene"
+
+#: themeeditorpage.cpp:213
+#, kde-format
+msgid "Filename of extra page"
+msgstr "Papildu lapas datnes nosaukums"
+
+#: themeeditorpage.cpp:213
+#, kde-format
+msgid "Filename:"
+msgstr "Datnes nosaukums:"
+
+#: themeeditorpage.cpp:259
+#, kde-format
+msgid "Do you want to save current project?"
+msgstr "Vai vēlaties saglabāt pašreizējo projektu?"
+
+#: themeeditorpage.cpp:260
+#, kde-format
+msgid "Save current project"
+msgstr "Saglabāt pašreizējo projektu"
+
+#: themetemplatewidget.cpp:37
+#, kde-format
+msgid "You can drag and drop element on editor to import template"
+msgstr "Elementu var ievilkt un nomest redaktorā, lai importētu veidni"

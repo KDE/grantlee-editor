@@ -1,0 +1,190 @@
+# Latvian translation for grantlee-editor.
+# This file is distributed under the same license as the grantlee-editor package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: grantlee-editor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: desktopfilepage.cpp:32
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nosaukums:"
+
+#: desktopfilepage.cpp:40
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Author:"
+msgstr "Autors:"
+
+#: desktopfilepage.cpp:47
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Email:"
+msgstr "E-pasts:"
+
+#: desktopfilepage.cpp:54
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Apraksts:"
+
+#: desktopfilepage.cpp:62
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Filename:"
+msgstr "Datnes nosaukums:"
+
+#: desktopfilepage.cpp:71
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Version:"
+msgstr "Versija:"
+
+#: desktopfilepage.cpp:80
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Extract Headers:"
+msgstr "Iegūt galvenes:"
+
+#: desktopfilepage.cpp:85
+#, kde-format
+msgid ""
+"Be careful, Grantlee does not support '-' in variable name. So when you want "
+"to add extra header as \"X-Original-To\" add \"X-Original-To\" in list, but "
+"use \"XOriginalTo\" as variable in Grantlee (remove '-' in name)."
+msgstr ""
+"Uzmanību: Grantlee mainīgo nosaukumos neatbalsta „-“. Tāpēc, ja vēlaties "
+"pievienot papildu galveni, piemēram, „X-Original-To“, sarakstā pievienojiet "
+"„X-Original-To“, bet Grantlee kā mainīgo lietojiet „XOriginalTo“ (nosaukumā "
+"noņemiet „-“)."
+
+#: desktopfilepage.cpp:131 editorpage.cpp:101
+#, kde-format
+msgid "Failed to add file into ZIP archive."
+msgstr "Neizdevās pievienot datni ZIP arhīvam."
+
+#: desktopfilepage.cpp:131 editorpage.cpp:101
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to add file"
+msgstr "Neizdevās pievienot datni"
+
+#: editorpage.cpp:90
+#, kde-format
+msgid "Failed to open file \"%1\"."
+msgstr "Neizdevās atvērt datni „%1“."
+
+#: managethemes.cpp:39
+#, kde-format
+msgctxt "@title:window"
+msgid "Manage Theme"
+msgstr "Pārvaldīt motīvus"
+
+#: managethemes.cpp:45
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Local themes:"
+msgstr "Lokālie motīvi:"
+
+#: managethemes.cpp:53
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete theme"
+msgstr "Dzēst motīvu"
+
+#: managethemes.cpp:97
+#, kde-format
+msgid "Do you want to remove the selected theme \"%1\" ?"
+msgstr "Vai vēlaties izņemt atlasīto motīvu „%1“?"
+
+#: managethemes.cpp:99
+#, kde-format
+msgid "Do you want to remove %1 selected themes?"
+msgstr "Vai vēlaties izņemt %1 atlasītos motīvus?"
+
+#: managethemes.cpp:101
+#, kde-format
+msgid "Remove theme"
+msgstr "Izņemt motīvu"
+
+#: managethemes.cpp:108
+#, kde-format
+msgid "Theme \"%1\" cannot be deleted. Please contact your administrator."
+msgstr "Motīvu „%1“ nevar izdzēst. Sazinieties ar administratoru."
+
+#: managethemes.cpp:109
+#, kde-format
+msgid "Delete theme failed"
+msgstr "Motīva dzēšana neizdevās"
+
+#: newthemedialog.cpp:32
+#, kde-format
+msgctxt "@title:window"
+msgid "New Theme"
+msgstr "Jauns motīvs"
+
+#: newthemedialog.cpp:39
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Theme name:"
+msgstr "Motīva nosaukums:"
+
+#: newthemedialog.cpp:48
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Theme directory:"
+msgstr "Motīva mape:"
+
+#: themeeditortabwidget.cpp:36
+#, kde-format
+msgid "Editor (%1)"
+msgstr "Redaktors (%1)"
+
+#: themeeditortabwidget.cpp:55
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close Tab"
+msgstr "Aizvērt cilni"
+
+#: themesession.cpp:60
+#, kde-format
+msgid "You are trying to load a theme which cannot be read by this application"
+msgstr "Jūs mēģināt ielādēt motīvu, ko šī lietotne nevar nolasīt"
+
+#: themesession.cpp:61
+#, kde-format
+msgctxt "@title:window"
+msgid "Error During Theme Loading"
+msgstr "Kļūda motīva ielādes laikā"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/configurewidget.ui:20
+#, kde-format
+msgid "Default theme path:"
+msgstr "Noklusējuma motīvu ceļš:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/configurewidget.ui:44
+#, kde-format
+msgid "Author email:"
+msgstr "Autora e-pasts:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/configurewidget.ui:61
+#, kde-format
+msgid "Author name:"
+msgstr "Autora vārds:"
